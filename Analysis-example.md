@@ -17,6 +17,9 @@ The monthly temperature data for regions corresponding to each leopard sample wa
 
 # Workflow deployment
 
+Conda is an open-source package and environment management system that simplifies the installation of multiple software packages and their dependencies. The aPhyloGeo-pipeline relies on Conda for efficient and accurate dependency installation. 
+
+All dependencies required by the aPhylo-Geo-pipeline are recorded in our [YAML file](https://github.com/tahiri-lab/aPhyloGeo-pipeline/blob/main/environment.yaml), which is used by Conda to install the necessary packages and minimize the risk of errors during installation. This approach provides a streamlined solution for installing and managing the dependencies of aPhyloGeo-pipeline, making it an accessible tool for researchers in various fields.
 
 # Workflow configuration
 
