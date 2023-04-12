@@ -25,13 +25,3 @@ The monthly temperature data for regions corresponding to each leopard sample wa
 
 
 # Output
-# Workflow deployment
-
-
-# Workflow configuration
-
-
-# Workflow running
-
-
-# Output
