@@ -23,6 +23,11 @@ All dependencies required by the aPhylo-Geo-pipeline are recorded in our [YAML f
 
 # Workflow configuration
 
+To configure the aPhyloGeo-pipeline, the YAML file must be completed with the required parameters. 
+
+The simplest way to do this is by modifying the [template YAML file](https://github.com/tahiri-lab/aPhyloGeo-pipeline/blob/main/config/config.yaml) provided by aPhyloGeo-pipeline according to the specific research needs while ensuring the parameter and file names remain unchanged. 
+
+The parameters that need to be set include:
 
 # Workflow running
 
