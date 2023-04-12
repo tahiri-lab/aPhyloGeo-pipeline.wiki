@@ -56,16 +56,19 @@ The parameters that need to be set include:
 -   **input files**:
     - [aln_leopard.fa](https://github.com/tahiri-lab/aPhyloGeo-pipeline/blob/main/config/aln_leopard.fa) - Multiple Sequence Alignment for nucleotide sequences in FASTA format 
     - [geo_leopard.csv](https://github.com/tahiri-lab/aPhyloGeo-pipeline/blob/main/config/geo_leopard.csv) - Environmental data corresponding to sequencing samples 
-    
-
-    
-   
-
 
 # Workflow running
 
+Running the workflow is straightforward by simply enter `snakemake -- use-conda --cores all` in the command line to execute the entire workflow. 
+
+Specifying `--cores all` means that all available CPU cores will be utilized. To use a specific number of cores, we can specify `--cores N`.
 
 # Output
 
- -  Sliding windows with Robinson–Foulds (RF) distance values below the user-set threshold and bootstrap values greater than the user-set threshold in a  `.csv` file
  -  `.csv` and related metadata will be stored in the 'results' directory.
+
+The aPhyloGeo-pipeline generates an output file in CSV format at the end of the analysis, which includes the average bootstrap value of the phylogenetic tree for each alignment window, as well as the RF distance between the phylogenetic tree of that window and the reference tree of a particular environmental feature.
+
+The bootstrap value estimates the confidence level of a given clade in a phylogenetic tree, while the RF distance quantifies the dissimilarity between the phylogenetic tree constructed from a sliding window and the reference tree constructed from an environmental feature. 
+
+The aPhyloGeo-pipeline also saves intermediate files, including sequence information, and Newick files for phylogenetic and reference trees, to facilitate further research.
