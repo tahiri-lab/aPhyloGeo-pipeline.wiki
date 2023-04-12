@@ -11,6 +11,10 @@
 
 ## Environmental dataset
 
+The monthly temperature data for regions corresponding to each leopard sample was collected from the [NASA/POWER website](https://power.larc.nasa.gov/data-access-viewer/) based on the geographical information provided in the article.
+
+<p align="justify">The study focused on nine geographical areas, namely Amur, Central Africa, India, Java, North Chinese, Persian, South Arabian, South Chinese, and Sri Lanka. Based on the hypothesis that subspecies variation in leopards is related to seasonal temperature variations, the temperature data was categorized into four seasons, and the seasonal averages were calculated from 1984 to 2000.
+
 # Workflow deployment
 
 
