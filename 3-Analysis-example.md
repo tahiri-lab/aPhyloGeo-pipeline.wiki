@@ -6,14 +6,14 @@
 
 ## Genetic dataset
 
-<p align="justify">The 31 NADH-5 gene sequences from leopards were aligned using the MUSCLE software (Edgar, 2004) to generate a multiple sequence alignment. The alignment programs vary based on data type, amount, and study purpose. For this reason, the aPhyloGeo-pipeline does not include alignment, offering more flexibility in choosing alignment strategies for a wider range of research projects. After completing alignment, the results (in FASTA format) are used as input for aPhyloGeo-pipeline.
+The 31 NADH-5 gene sequences from leopards were aligned using the MUSCLE software (Edgar, 2004) to generate a multiple sequence alignment. The alignment programs vary based on data type, amount, and study purpose. For this reason, the aPhyloGeo-pipeline does not include alignment, offering more flexibility in choosing alignment strategies for a wider range of research projects. After completing alignment, the results (in FASTA format) are used as input for aPhyloGeo-pipeline (see [aln_leopard.fa](https://github.com/tahiri-lab/aPhyloGeo-pipeline/blob/main/config/aln_leopard.fa)).
 <p align="justify">Samples information and sequencing methods were described in the literature (Uphyrkina et al., 2001), including GenBank accession numbers (AY035260-AY035275, AY035277-AY035290, AY035292).
 
 ## Environmental dataset
 
 The monthly temperature data for regions corresponding to each leopard sample was collected from the [NASA/POWER website](https://power.larc.nasa.gov/data-access-viewer/) based on the geographical information provided in the article.
 
-<p align="justify">The study focused on nine geographical areas, namely Amur, Central Africa, India, Java, North Chinese, Persian, South Arabian, South Chinese, and Sri Lanka. Based on the hypothesis that subspecies variation in leopards is related to seasonal temperature variations, the temperature data was categorized into four seasons, and the seasonal averages were calculated from 1984 to 2000.
+The study focused on nine geographical areas, namely Amur, Central Africa, India, Java, North Chinese, Persian, South Arabian, South Chinese, and Sri Lanka. Based on the hypothesis that subspecies variation in leopards is related to seasonal temperature variations, the temperature data was categorized into four seasons, and the seasonal averages were calculated from 1984 to 2000 (see [geo_leopard.csv](https://github.com/tahiri-lab/aPhyloGeo-pipeline/blob/main/config/geo_leopard.csv)).
 
 # Workflow deployment
 
