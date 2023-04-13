@@ -65,8 +65,8 @@ The parameters that need to be set include:
 
 _**3.2 Prepare the input files**_:
 
-	- A file of multiple sequences alignment in FASTA format
-	- A CSV file includes environmental data on the geographical habitat of the studied species
+* A file of multiple sequences alignment in FASTA format
+* A CSV file includes environmental data on the geographical habitat of the studied species
 <br>
 
 **4. Execute the workflow.**
