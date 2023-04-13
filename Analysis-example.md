@@ -59,7 +59,7 @@ The parameters that need to be set include:
 
 # Workflow running
 
-Running the workflow is straightforward by simply enter `snakemake -- use-conda --cores all` in the command line to execute the entire workflow. 
+Running the workflow is straightforward by simply entering `snakemake -- use-conda --cores all` in the command line to execute the entire workflow. 
 
 Specifying `--cores all` means that all available CPU cores will be utilized. To use a specific number of cores, we can specify `--cores N`.
 
@@ -72,3 +72,14 @@ The aPhyloGeo-pipeline generates an output file in CSV format at the end of the 
 The bootstrap value estimates the confidence level of a given clade in a phylogenetic tree, while the RF distance quantifies the dissimilarity between the phylogenetic tree constructed from a sliding window and the reference tree constructed from an environmental feature. 
 
 The aPhyloGeo-pipeline also saves intermediate files, including sequence information, and Newick files for phylogenetic and reference trees, to facilitate further research.
+
+![output-visualization-1](https://github.com/tahiri-lab/aPhyloGeo-pipeline/blob/main/images/example1.jpg)
+
+**Fig.1. Variation of bootstrap value and normalized Robinson and Foulds (RF) distance on the Multiple Sequence Alignment (MSA)** <br><br>
+
+![output-visualization-2](https://github.com/tahiri-lab/aPhyloGeo-pipeline/blob/main/images/example2.jpg)
+
+**Fig. 2. Variation of normalized Robinson and Foulds (RF) distance on the Multiple Sequence Alignment (MSA) for different temperatures in four seasonal groups**
+<br><br>
+
+
