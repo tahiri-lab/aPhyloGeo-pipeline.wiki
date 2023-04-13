@@ -1,4 +1,4 @@
-<p align="justify">In 2001, Uphyrkina et al. conducted a study on the geographical partitioning of modern leopards (Panthera pardus) using DNA sequence variation in two mtDNA regions: 1) a 611 bp segment of the nicotinamide adenine dinucleotide hydrogen 5 (NADH-5) gene, and 2) a 116 bp segment of the control region (CR). However, the study did not include an integrated analysis of molecular genetic variation and specific environmental features, which is a crucial aspect in understanding the complex relationships between genetic variation and environmental factors.
+<p align="justify">In 2001, Uphyrkina et al. conducted a study on the geographical partitioning of modern leopards (_Panthera pardus_) using DNA sequence variation in two mtDNA regions: 1) a 611 bp segment of the nicotinamide adenine dinucleotide hydrogen 5 (NADH-5) gene, and 2) a 116 bp segment of the control region (CR). However, the study did not include an integrated analysis of molecular genetic variation and specific environmental features, which is a crucial aspect in understanding the complex relationships between genetic variation and environmental factors.
 
 # Datasets preparation
 
@@ -83,3 +83,11 @@ The aPhyloGeo-pipeline also saves intermediate files, including sequence informa
 <br><br>
 
 
+***
+
+### References
+Edgar,R.C. (2004) MUSCLE: multiple sequence alignment with high accuracy and high throughput. Nucleic acids research, 32(5), 1792-1797.
+
+Marzouk,O.A. (2021) Assessment of global warming in Al Buraimi, sultanate of Oman based on statistical analysis of NASA POWER data over 39 years, and testing the reliability of NASA POWER against meteorological measurements. Heliyon, 7(3), e06625.
+
+Uphyrkina,O. et al. (2001) Phylogenetics, genome diversity and origin of modern leopard, Panthera pardus. Molecular ecology, 10(11), 2617-2633.
