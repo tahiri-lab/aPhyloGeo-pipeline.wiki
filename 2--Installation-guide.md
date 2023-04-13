@@ -2,7 +2,7 @@
 
     git clone https://github.com/tahiri-lab/aPhyloGeo-pipeline.git
     cd aPhyloGeo-pipeline
-
+<br>
 
 **2. 🚀 Install dependencies.** <br><br>
 ***2.1 If you do not have Conda installed, then use the following method to install it. If you already have Conda installed, then refer directly to the next step (2.2).***
@@ -27,7 +27,9 @@
  ***2.3 Activate the environment***   <br>
  
     conda activate aPhyloGeo
-    
+
+<br> 
+   
 **3. Configure the workflow**
 
 _**3.1 Prepare the config file**_:
@@ -64,7 +66,8 @@ The parameters that need to be set include:
 _**3.2 Prepare the input files**_:
 
 	- A file of multiple sequences alignment in FASTA format
-	- A CSV file includes environmental data on the geographical habitat of the studied species <br> <br>
+	- A CSV file includes environmental data on the geographical habitat of the studied species
+<br>
 
 **4. Execute the workflow.**
 
