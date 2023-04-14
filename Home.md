@@ -12,4 +12,30 @@ data and molecular genetic data, such as climate data, nucleotide or amino acid 
 <p align="justify">The aPhyloGeo-pipeline is scalable, reproducible, customizable, and easy to use, making it an effective tool for phylogeographic research. It is easily automatable from the Snakemake Workflow Catalog. Additionally, Snakemake developers can import the entire aPhyloGeo workflow or its parts into their projects via the modularization system introduced with Snakemake 6.0 (Mölder et al., 2021).
 
 
+***
+
+### References
+
+Cardoso,P. et al. (2022) Calculating functional diversity metrics using neighbour-joining trees. bioRxiv, 2022-11.
+
+Cock,P.J. et al. (2009) Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics, 25(11), 1422-1423.
+
+Jalili,V. et al. (2020) The Galaxy platform for accessible, reproducible and collaborative biomedical analyses: 2020 update. Nucleic acids research, 48(W1), W395-W402.
+
+Knowles,L.L. and Maddison,W.P. (2002) Statistical phylogeography. Molecular Ecology, 11(12), 2623-2635.
+
+Köster,J. and Rahmann,S. (2012) Snakemake-- a scalable bioinformatics workflow engine. Bioinformatics, 28(19), 2520-2522.
+
+Matthew,R.O. and Smith,T.B. (1998) Ecology and speciation. Trends in Ecology & Evolution, 13(12), 502–506.
+
+McKinney,W. (2011) pandas: a foundational Python library for data analysis and statistics. Python for high performance and scientific computing, 14(9), 1-9.
+
+Mölder,F. et al. (2021) Sustainable data analysis with Snakemake. F1000Research, 10.
+
+Schluter,D. (2001) Ecology and the origin of species. Trends in ecology & evolution, 16(7), 372–380.
+
+Spišaková,V. et al. (2023) Nextflow in bioinformatics: Executors performance comparison using genomics data. Future Generation Computer Systems, 142(2023), 328-339.
+
+Wratten,L. et al. (2021) Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers. Nature methods, 18(10), 1161-1168.
+
 
