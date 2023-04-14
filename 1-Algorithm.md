@@ -17,3 +17,36 @@
 <p align=justify>7. Further filtering based on the bootstrap threshold (Step 7 in Figure): Windows with bootstrap values greater than the threshold are allowed to proceed to the next analysis stage.
 
 <p align=justify>8. Further filtering based on RF distance (Step 8 and Step 9 in Figure): The RF distance between each combination of the filtered phylogenetic tree (Step 7 in Figure) and the reference tree (Step 1b in Figure) is calculated to identify windows where patterns of genetic variation within species may correlate with geographic features diversity. A window with a low RF distance value suggests a potential correlation between genetic variation and geographic feature diversity. To identify these windows, a threshold is set for the RF distance values. The information for each window with an RF distance below this threshold is recorded. The relevant information was saved in a CSV file.
+
+
+***
+
+**Reference**
+
+Afrifa-Yamoah,E. et al. (2020) Missing data imputation of high‐resolution temporal climate time series data. Meteorological Applications, 27(1), e1873.
+
+Başakın,E.E. et al. (2023) Developing a novel approach for missing data imputation of solar radiation: A hybrid differential evolution algorithm based eXtreme gradient boosting model. Energy Conversion and Management, (280) 116780.
+
+Hübner,L. et al. (2021) Exploring parallel MPI fault tolerance mechanisms for phylogenetic inference with RAxML-NG. Bioinformatics, 37(22), 4056-4063.
+
+Kozlov,A.M. et al. (2019) RAxML-NG: a fast, scalable and user-friendly tool for maximum likelihood phylogenetic inference. Bioinformatics, 35(21), 4453-4455.
+
+Lachance,M.A. (2022) Phylogenies in yeast species descriptions: In defense of neighbor‐joining. Yeast, 39(10), 513-520.
+
+Liu,K.C. et al. (2011) RAxML and FastTree: comparing two methods for large-scale maximum likelihood phylogeny estimation. PloS one, 6(11), e27731.
+
+Mihaescu,R. et al. (2009) Why neighbor-joining works. Algorithmica, 54, 1-24.
+
+Nei,M. (1996) Phylogenetic analysis in molecular evolutionary genetics. Annual review of genetics, 30(1), 371-403.
+
+Popolizio,M. et al. (2021) Missing data imputation in meteorological datasets with the GAIN method. 2021 IEEE International Workshop on Metrology for Indus- try 4.0 & IoT (MetroInd4. 0&IoT), 556-560.
+
+Price,M.N. et al. (2009) FastTree: computing large minimum evolution trees with profiles instead of a distance matrix. Molecular biology and evolution, 26(7), 1641-1650.
+
+Sahoo,A, and Dillip, K.G. (2022) Imputation of missing precipitation data using KNN, SOM, RF, and FNN. Soft Computing, 26(12), 5919-5936.
+
+Stamatakis,A. (2014) RAxML version 8: a tool for phylogenetic analysis and post- analysis of large phylogenies. Bioinformatics, 30(9), 1312-1313.
+
+Sul,S.J. and Williams,T.L. (2008) An experimental analysis of robinson-foulds distance matrix algorithms. In Algorithms-ESA 2008: 16th Annual European Symposium, Karlsruhe, Germany, September 15-17, 2008. Proceedings 16. Springer Berlin Heidelberg, 2008, 793-804.
+
+Yang,Z. and Bruce,R. (2021) Molecular phylogenetics: principles and practice. Nature reviews genetics, 13(5), 303-314.
