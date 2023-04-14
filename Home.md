@@ -14,7 +14,7 @@ data and molecular genetic data, such as climate data, nucleotide or amino acid 
 
 ***
 
-### References
+**References**
 
 Cardoso,P. et al. (2022) Calculating functional diversity metrics using neighbour-joining trees. bioRxiv, 2022-11.
 
